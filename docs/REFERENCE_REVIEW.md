@@ -15,7 +15,7 @@ If the links don't open the right page, tell Claude. The link pattern lives in o
 Also check:
 
 - [ ] Each topic's summary, teaching aim and sample approach in `src/data/topics.ts` (original wording; check for accuracy).
-- [ ] Love People—Make Disciples link: https://www.jw.org/en/library/brochures/love-people-make-disciples/
+- [x] Love People—Make Disciples link: https://www.jw.org/en/library/brochures/love-people-make-disciples/
 - [x] Home "Daily Thought": Psalm 37:29
 
 | ✓ | Topic | Reference | Note | Link |

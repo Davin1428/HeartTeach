@@ -25,9 +25,9 @@ describe('Home', () => {
     )
   })
 
-  it('still labels the unchecked brochure link as pending review', () => {
+  it('shows no pending-review labels once every link is checked', () => {
     renderApp('/')
-    expect(screen.getAllByText('Pending review')).toHaveLength(1)
+    expect(screen.queryByText('Pending review')).not.toBeInTheDocument()
   })
 
   it('"Try It Now" opens Put It Into Words', async () => {

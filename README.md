@@ -146,8 +146,7 @@ review** until someone checks them.
 ## Items flagged for Davin
 
 1. ~~Daily Thought (Psalm 37:29)~~ Checked on 2026-12-20.
-2. **Love People—Make Disciples link** comes from blueprint Appendix B. Open it once to confirm
-   it works, then tell Claude so it can be marked as checked.
+2. ~~Love People—Make Disciples link~~ Checked on 2026-12-20.
 3. **Home illustration** is cropped from the approved Home mockup, because no separate image
    was supplied. A clean copy of the illustration (without the logo or phone status bar) would
    look sharper. Replace `src/assets/home-hero.webp` with it.
