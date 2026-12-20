@@ -276,7 +276,7 @@ export function PutItIntoWordsScreen() {
             <div className="sample__body">
               <p>{topic.sampleApproach}</p>
               <p className="muted">
-                One example written by HeartTeach, not the only right answer. Wording pending review.
+                One example written by HeartTeach, not the only right answer.
               </p>
             </div>
           )}
