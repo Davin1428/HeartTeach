@@ -69,9 +69,9 @@ their current free-plan limits when you sign up; a small app like this is far be
 Cloudflare Pages already sends unknown paths (like `/growth`) to the app, so refreshing a
 page works without extra settings.
 
-If you deploy with the newer **Workers** flow (`npx wrangler deploy`) instead of Pages, open a
-page such as `/learn/scripture-connections` on the live site and press refresh. If you get a
-"not found" page, the Worker needs single-page-app mode turned on for its static assets.
+If you deploy with the newer **Workers** flow (build `npm run build`, deploy
+`npx wrangler deploy`) instead of Pages, the settings come from `wrangler.jsonc` in this repo.
+It serves `dist/` and turns on single-page-app mode, so refreshing a page such as `/growth` works.
 
 ### Option B: Netlify
 
