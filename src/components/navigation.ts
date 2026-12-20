@@ -33,6 +33,9 @@ export function sectionForPath(pathname: string): NavSection | null {
 /** Where the header's back link goes from a given path. */
 export function backLinkForPath(pathname: string): { to: string; label: string } | null {
   if (pathname === '/') return null
+  if (pathname.startsWith('/learn/scripture-connections/')) {
+    return { to: '/learn/scripture-connections', label: 'Topics' }
+  }
   if (pathname.startsWith('/learn/')) return { to: '/learn', label: 'Learn' }
   return { to: '/', label: 'Home' }
 }

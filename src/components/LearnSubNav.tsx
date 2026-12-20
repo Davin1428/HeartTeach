@@ -8,7 +8,7 @@ export function LearnSubNav() {
     <nav className="sub-nav" aria-label="Learn tools">
       <ul className="sub-nav__list">
         {LEARN_FEATURES.map((feature) => {
-          const isActive = pathname === feature.path
+          const isActive = pathname === feature.path || pathname.startsWith(`${feature.path}/`)
           const Icon = feature.icon
           return (
             <li key={feature.id}>

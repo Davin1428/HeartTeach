@@ -18,6 +18,7 @@ import { NotFoundScreen } from './screens/NotFoundScreen'
 import { PutItIntoWordsScreen } from './screens/PutItIntoWordsScreen'
 import { ScriptureConnectionsScreen } from './screens/ScriptureConnectionsScreen'
 import { ScriptureRecallScreen } from './screens/ScriptureRecallScreen'
+import { TopicDetailScreen } from './screens/TopicDetailScreen'
 
 /** All app routes. The router itself is chosen in main.tsx (or tests). */
 export function AppRoutes() {
@@ -28,6 +29,10 @@ export function AppRoutes() {
         <Route path="learn" element={<LearnScreen />} />
         <Route path={CONVERSATION_STUDIO.path} element={<ConversationStudioScreen />} />
         <Route path={SCRIPTURE_CONNECTIONS.path} element={<ScriptureConnectionsScreen />} />
+        <Route
+          path={`${SCRIPTURE_CONNECTIONS.path}/:topicId`}
+          element={<TopicDetailScreen />}
+        />
         <Route path={SCRIPTURE_RECALL.path} element={<ScriptureRecallScreen />} />
         <Route path={PUT_IT_INTO_WORDS.path} element={<PutItIntoWordsScreen />} />
         <Route path={MINISTRY_SPACE.path} element={<MinistrySpaceScreen />} />
