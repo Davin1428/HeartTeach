@@ -33,7 +33,7 @@ export interface Topic {
   references: SourceEntry[]
   teachingAim: string
   conversationQuestion: string
-  /** An original example of a simple, warm explanation. */
+  /** An original example of a simple, warm explanation. Wording approved by Davin on 2026-12-20. */
   sampleApproach: string
   nextTopicId: string
   reviewStatus: ReviewStatus
