@@ -7,6 +7,8 @@ interface SourceLinkProps {
   /** Visible link text. */
   children: ReactNode
   className?: string
+  /** Hide the per-link badge when the screen already shows a review notice. */
+  hideBadge?: boolean
 }
 
 /**
@@ -14,7 +16,7 @@ interface SourceLinkProps {
  * entry has not been checked yet, a "Pending review" label is shown beside it.
  * Renders nothing if the entry has no URL.
  */
-export function SourceLink({ source, children, className }: SourceLinkProps) {
+export function SourceLink({ source, children, className, hideBadge = false }: SourceLinkProps) {
   if (!source.jwOrgUrl) return null
   return (
     <span className="source-link-wrap">
@@ -28,7 +30,7 @@ export function SourceLink({ source, children, className }: SourceLinkProps) {
         <ExternalLink aria-hidden="true" size={16} />
         <span className="visually-hidden"> (opens JW.org in a new tab)</span>
       </a>
-      {!isVerified(source) && <PendingReviewBadge />}
+      {!hideBadge && !isVerified(source) && <PendingReviewBadge />}
     </span>
   )
 }

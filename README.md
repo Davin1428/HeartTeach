@@ -14,7 +14,7 @@ privately planning your ministry. It is a personal project shared free with frie
 | --- | --- | --- |
 | 0. Setup | Repository, tooling, theme tokens, routes, README | Done |
 | 1. Visual shell | Home plus seven navigable placeholder screens | Done |
-| 2. Learning core | Scripture Connections, Scripture Recall, Put It Into Words | Not started |
+| 2. Learning core | Scripture Connections, Scripture Recall, Put It Into Words | Done (references pending review) |
 | 3. Conversation Studio | Scripted practice scenarios and reflection | Not started |
 | 4. Personal area | Private, device-only ministry records and goals | Not started |
 | 5. Accounts (optional) | Secure login and synced private data | Not started |
@@ -69,6 +69,10 @@ their current free-plan limits when you sign up; a small app like this is far be
 Cloudflare Pages already sends unknown paths (like `/growth`) to the app, so refreshing a
 page works without extra settings.
 
+If you deploy with the newer **Workers** flow (build `npm run build`, deploy
+`npx wrangler deploy`) instead of Pages, the settings come from `wrangler.jsonc` in this repo.
+It serves `dist/` and turns on single-page-app mode, so refreshing a page such as `/growth` works.
+
 ### Option B: Netlify
 
 1. Sign in at https://app.netlify.com (free account).
@@ -86,6 +90,9 @@ src/
   config/features.ts       The seven destinations: titles, paths, colors, planned items
   data/sourceRegistry.ts   Editorial registry of scripture references and JW.org links
   data/todaysFocus.ts      Home screen copy and the rotating teaching challenge
+  data/topics.ts           Bible topics: original summaries, references, teaching aims
+  data/scripture.ts        Bible book names and the JW.org link pattern
+  services/                Device-only storage, practice progress, recall question sets
   screens/                 One file per screen
   styles/app.css           Layout and component styles
   theme/tokens.css         Brand colors, type, spacing (blueprint section 2)
@@ -101,6 +108,7 @@ src/
 | Learn (hub for the four practice tools) | `/learn` | Learn |
 | Conversation Studio | `/learn/conversation-studio` | Learn |
 | Scripture Connections | `/learn/scripture-connections` | Learn |
+| A topic page | `/learn/scripture-connections/<topic-id>` | Learn |
 | Scripture Recall | `/learn/scripture-recall` | Learn |
 | Put It Into Words | `/learn/put-it-into-words` | Learn |
 | My Ministry Space | `/ministry` | My Ministry |
@@ -119,7 +127,25 @@ onto a small phone. All seven destinations are on Home as launch cards.
 - My Growth Journey has no levels, caps, rankings or overall percentages.
 - Personal ministry records stay on the device and never go into analytics, links or AI.
 
+## What works in Phase 2
+
+- **Scripture Connections:** search, category filters and nine topics. Each topic page has a
+  short original summary, key scriptures with "Open on JW.org" links, a teaching aim, a
+  conversation question, and links to practice it or go to the next topic.
+- **Scripture Recall:** two matching games (topic to scripture, scripture to topic) in sets of
+  five, with feedback and a JW.org link after each answer, plus "Review missed". It counts only
+  finished sets, saved on this device.
+- **Put It Into Words:** pick a question and a scripture, explain it in your own words, add a
+  follow-up question, tick a self-review checklist, use an optional 60-second timer, and see a
+  sample approach. Attempts can be saved, edited and deleted, and stay on this device only.
+
+All references are marked **Pending review** until checked. See
+[docs/REFERENCE_REVIEW.md](docs/REFERENCE_REVIEW.md) for the checklist.
+
 ## Items flagged for Davin
+
+**Phase 2 references:** check the 20 references and links in
+[docs/REFERENCE_REVIEW.md](docs/REFERENCE_REVIEW.md).
 
 1. **Daily Thought (Psalm 37:29)** is taken from the Home mockup and marked *Pending review*.
    It has no link yet. Once you confirm the reference and its JW.org page, fill in `jwOrgUrl`,

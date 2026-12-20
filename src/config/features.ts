@@ -101,24 +101,7 @@ export const SCRIPTURE_CONNECTIONS: Feature = {
   icon: BookOpen,
   tone: 'green',
   section: 'learn',
-  planned: [
-    {
-      title: 'Topic search and filters',
-      description: 'Find a Bible subject quickly by name or category.',
-      phase: 2,
-    },
-    {
-      title: 'Topic cards',
-      description:
-        'Short original summaries with checked scripture references and direct links to JW.org.',
-      phase: 2,
-    },
-    {
-      title: 'Teaching ideas',
-      description: 'A teaching aim and a conversation question for each topic.',
-      phase: 2,
-    },
-  ],
+  planned: [],
 }
 
 export const SCRIPTURE_RECALL: Feature = {
@@ -131,23 +114,7 @@ export const SCRIPTURE_RECALL: Feature = {
   icon: Brain,
   tone: 'gold',
   section: 'learn',
-  planned: [
-    {
-      title: 'Location and topic matching',
-      description: 'Match a scripture to its topic, or a topic to the right scripture.',
-      phase: 2,
-    },
-    {
-      title: 'Review missed references',
-      description: 'Come back to the ones you missed, with an "Open on JW.org" link.',
-      phase: 2,
-    },
-    {
-      title: 'Learning sets',
-      description: 'Short practice sets. Progress counts sets you finished, nothing more.',
-      phase: 2,
-    },
-  ],
+  planned: [],
 }
 
 export const PUT_IT_INTO_WORDS: Feature = {
@@ -160,24 +127,7 @@ export const PUT_IT_INTO_WORDS: Feature = {
   icon: Target,
   tone: 'purple',
   section: 'learn',
-  planned: [
-    {
-      title: 'Explain it your way',
-      description:
-        'Pick a checked scripture, type a simple explanation and add a kind follow-up question.',
-      phase: 2,
-    },
-    {
-      title: 'Optional timed practice',
-      description: 'Try a 30 to 60 second explanation if you want to. It is never required.',
-      phase: 2,
-    },
-    {
-      title: 'Self-review checklist',
-      description: 'A simple checklist to look over your own explanation, then edit or retry.',
-      phase: 2,
-    },
-  ],
+  planned: [],
 }
 
 export const MINISTRY_SPACE: Feature = {
