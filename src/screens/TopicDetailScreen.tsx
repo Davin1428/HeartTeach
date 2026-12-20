@@ -4,6 +4,7 @@ import { LearnSubNav } from '../components/LearnSubNav'
 import { ReviewNotice } from '../components/ReviewNotice'
 import { SourceLink } from '../components/SourceLink'
 import { PUT_IT_INTO_WORDS, SCRIPTURE_CONNECTIONS } from '../config/features'
+import { isVerified } from '../data/sourceRegistry'
 import { getTopic } from '../data/topics'
 
 export function TopicDetailScreen() {
@@ -35,7 +36,7 @@ export function TopicDetailScreen() {
         <p className="topic-header__question">{topic.question}</p>
       </header>
 
-      <ReviewNotice />
+      {!topic.references.every(isVerified) && <ReviewNotice />}
 
       <section className="card" aria-labelledby="summary-heading">
         <h2 id="summary-heading" className="card__heading">
@@ -94,7 +95,9 @@ export function TopicDetailScreen() {
       </div>
 
       <p className="muted review-meta">
-        {topic.reviewedOn ? `Reviewed on ${topic.reviewedOn}` : 'Not yet reviewed against JW.org'}
+        {topic.references.every(isVerified)
+          ? `Scriptures checked on JW.org on ${topic.references[0].checkedOn}`
+          : 'Scriptures not yet checked on JW.org'}
       </p>
     </div>
   )

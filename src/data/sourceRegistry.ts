@@ -39,13 +39,12 @@ export const SOURCE_REGISTRY: Record<string, SourceEntry> = {
   },
   'psalm-37-29': {
     id: 'psalm-37-29',
-    claimSummary: 'Sample "Daily Thought" reference from the approved Home mockup.',
+    claimSummary: '"Daily Thought" reference from the approved Home mockup.',
     scriptureReference: 'Psalm 37:29',
-    // Left empty on purpose: the exact JW.org verse link has not been checked yet.
-    jwOrgUrl: '',
-    checkedOn: null,
-    checkedBy: null,
-    reviewStatus: 'pending',
+    jwOrgUrl: 'https://www.jw.org/en/library/bible/nwt/books/psalms/37/',
+    checkedOn: '2026-12-20',
+    checkedBy: 'Davin',
+    reviewStatus: 'verified',
   },
 }
 

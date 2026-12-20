@@ -17,10 +17,17 @@ describe('Home', () => {
     }
   })
 
-  it('marks the unchecked Daily Thought reference as pending review', () => {
+  it('links the checked Daily Thought reference to JW.org', () => {
     renderApp('/')
-    expect(screen.getByText('Psalm 37:29')).toBeInTheDocument()
-    expect(screen.getAllByText('Pending review').length).toBeGreaterThan(0)
+    expect(screen.getByRole('link', { name: /Psalm 37:29/ })).toHaveAttribute(
+      'href',
+      'https://www.jw.org/en/library/bible/nwt/books/psalms/37/',
+    )
+  })
+
+  it('still labels the unchecked brochure link as pending review', () => {
+    renderApp('/')
+    expect(screen.getAllByText('Pending review')).toHaveLength(1)
   })
 
   it('"Try It Now" opens Put It Into Words', async () => {
