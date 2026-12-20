@@ -1,0 +1,63 @@
+/*
+ * HeartTeach theme tokens.
+ * Brand colors come from the blueprint (section 2, "proposed" tokens).
+ * The "-strong" shades are darker versions used behind white text so that
+ * text meets WCAG AA contrast (4.5:1 or better). Gold cards use navy text.
+ */
+:root {
+  /* Brand */
+  --ht-navy: #123465;
+  --ht-blue: #1767b7;
+  --ht-blue-strong: #155da8;
+  --ht-gold: #e5a524;
+  --ht-gold-soft: #fdf3dc;
+  --ht-green: #4a9b43;
+  --ht-green-strong: #2e7d32;
+  --ht-green-soft: #e8f5e6;
+  --ht-teal: #138e92;
+  --ht-teal-strong: #0f6f73;
+  --ht-purple: #8245ae;
+  --ht-purple-strong: #6b3a94;
+  --ht-coral: #da5d59;
+  --ht-coral-strong: #b23b37;
+  --ht-offwhite: #f8fafc;
+
+  /* Surfaces and text */
+  --ht-bg: var(--ht-offwhite);
+  --ht-surface: #ffffff;
+  --ht-surface-tint: #eef4fb;
+  --ht-border: #dbe4ef;
+  --ht-text: var(--ht-navy);
+  --ht-text-muted: #4a5d78;
+  --ht-focus: #e5a524;
+  --ht-sky-top: #cfe6fb;
+  --ht-sky-bottom: #f8fafc;
+
+  /* Type */
+  --ht-font: 'Nunito Variable', 'Nunito', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ht-text-xs: 0.8125rem;
+  --ht-text-sm: 0.9375rem;
+  --ht-text-md: 1rem;
+  --ht-text-lg: 1.25rem;
+  --ht-text-xl: 1.5rem;
+  --ht-text-2xl: 1.875rem;
+
+  /* Shape and spacing */
+  --ht-radius-sm: 10px;
+  --ht-radius-md: 16px;
+  --ht-radius-lg: 22px;
+  --ht-radius-pill: 999px;
+  --ht-space-1: 4px;
+  --ht-space-2: 8px;
+  --ht-space-3: 12px;
+  --ht-space-4: 16px;
+  --ht-space-5: 24px;
+  --ht-space-6: 32px;
+  --ht-shadow-card: 0 2px 6px rgba(18, 52, 101, 0.08), 0 8px 24px rgba(18, 52, 101, 0.06);
+  --ht-shadow-raised: 0 -2px 16px rgba(18, 52, 101, 0.1);
+
+  /* Layout */
+  --ht-max-width: 960px;
+  --ht-tap-target: 48px;
+  --ht-nav-height: 68px;
+}
