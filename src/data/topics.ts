@@ -1,4 +1,4 @@
-import { scriptureEntry } from './scripture'
+import { CHECKED_BY_DAVIN_2026_12_20 as CHECKED, scriptureEntry } from './scripture'
 import type { ReviewStatus, SourceEntry } from './sourceRegistry'
 
 /**
@@ -7,8 +7,8 @@ import type { ReviewStatus, SourceEntry } from './sourceRegistry'
  *
  * Every summary, teaching aim, question and sample approach is ORIGINAL
  * HeartTeach wording. No Bible text or publication text is copied here.
- * Everything starts as "pending" until Davin checks it against JW.org or
- * JW Library and fills in checkedOn and checkedBy.
+ * Scripture references and links: checked by Davin on 2026-12-20.
+ * Topic wording (summaries, aims, sample approaches) is still "pending" review.
  */
 
 export const CATEGORIES = [
@@ -50,9 +50,9 @@ export const TOPICS: Topic[] = [
     summary:
       'The Bible promises that the earth will become a peaceful home where good people live forever, free from sickness, pain and death.',
     references: [
-      scriptureEntry('psalms', 37, '29', 'The righteous will live on the earth forever.'),
-      scriptureEntry('isaiah', 35, '5, 6', 'Disabilities will be healed.'),
-      scriptureEntry('revelation', 21, '3, 4', 'Death, mourning and pain will be gone.'),
+      scriptureEntry('psalms', 37, '29', 'The righteous will live on the earth forever.', CHECKED),
+      scriptureEntry('isaiah', 35, '5, 6', 'Disabilities will be healed.', CHECKED),
+      scriptureEntry('revelation', 21, '3, 4', 'Death, mourning and pain will be gone.', CHECKED),
     ],
     teachingAim: 'Help the person see that the Bible gives a real, hopeful future for the earth.',
     conversationQuestion: 'If you could change one thing about the world, what would it be?',
@@ -70,8 +70,8 @@ export const TOPICS: Topic[] = [
     summary:
       'Jesus promised that many who have died will be brought back to life, with the opportunity to live on earth.',
     references: [
-      scriptureEntry('john', 5, '28, 29', 'Those in the memorial tombs will come out.'),
-      scriptureEntry('acts', 24, '15', 'There will be a resurrection of righteous and unrighteous.'),
+      scriptureEntry('john', 5, '28, 29', 'Those in the memorial tombs will come out.', CHECKED),
+      scriptureEntry('acts', 24, '15', 'There will be a resurrection of righteous and unrighteous.', CHECKED),
     ],
     teachingAim: 'Comfort the person with the Bible’s promise that the dead will live again.',
     conversationQuestion: 'Have you ever wondered whether you will see a loved one again?',
@@ -89,9 +89,9 @@ export const TOPICS: Topic[] = [
     summary:
       'God’s Kingdom is a real government in heaven, with Jesus as King. It will replace human governments and make sure God’s will is done on earth.',
     references: [
-      scriptureEntry('daniel', 2, '44', 'God’s Kingdom will replace all other kingdoms.'),
-      scriptureEntry('matthew', 6, '9, 10', 'Jesus taught us to pray for the Kingdom to come.'),
-      scriptureEntry('revelation', 11, '15', 'The Kingdom of the world becomes the Kingdom of God and his Christ.'),
+      scriptureEntry('daniel', 2, '44', 'God’s Kingdom will replace all other kingdoms.', CHECKED),
+      scriptureEntry('matthew', 6, '9, 10', 'Jesus taught us to pray for the Kingdom to come.', CHECKED),
+      scriptureEntry('revelation', 11, '15', 'The Kingdom of the world becomes the Kingdom of God and his Christ.', CHECKED),
     ],
     teachingAim: 'Show that God’s Kingdom is a real government that will solve mankind’s problems.',
     conversationQuestion: 'Do you think any human government could ever solve all our problems?',
@@ -109,9 +109,9 @@ export const TOPICS: Topic[] = [
     summary:
       'Suffering is not caused by God. The Bible explains that the world is under the influence of the Devil, and it gives the hope that God will end suffering.',
     references: [
-      scriptureEntry('james', 1, '13', 'God does not try anyone with evil things.'),
-      scriptureEntry('1-john', 5, '19', 'The whole world lies in the power of the wicked one.'),
-      scriptureEntry('isaiah', 65, '17', 'Former painful things will not be remembered.'),
+      scriptureEntry('james', 1, '13', 'God does not try anyone with evil things.', CHECKED),
+      scriptureEntry('1-john', 5, '19', 'The whole world lies in the power of the wicked one.', CHECKED),
+      scriptureEntry('isaiah', 65, '17', 'Former painful things will not be remembered.', CHECKED),
     ],
     teachingAim: 'Help the person see that God is not to blame for suffering and that he will end it.',
     conversationQuestion: 'Have you ever felt that God was to blame when something bad happened?',
@@ -127,7 +127,7 @@ export const TOPICS: Topic[] = [
     question: 'Does God have a personal name?',
     category: 'God & Jesus',
     summary: 'The Bible shows that God has a personal name, Jehovah, and he wants us to know it.',
-    references: [scriptureEntry('psalms', 83, '18', 'God’s name is Jehovah.')],
+    references: [scriptureEntry('psalms', 83, '18', 'God’s name is Jehovah.', CHECKED)],
     teachingAim: 'Help the person learn God’s name and feel closer to him.',
     conversationQuestion: 'Do you think knowing someone’s name helps you feel closer to them?',
     sampleApproach:
@@ -144,8 +144,8 @@ export const TOPICS: Topic[] = [
     summary:
       'The Bible compares death to a deep sleep. The dead are not aware of anything, so they are not suffering.',
     references: [
-      scriptureEntry('ecclesiastes', 9, '5', 'The dead are conscious of nothing.'),
-      scriptureEntry('psalms', 146, '4', 'At death, a person’s thoughts perish.'),
+      scriptureEntry('ecclesiastes', 9, '5', 'The dead are conscious of nothing.', CHECKED),
+      scriptureEntry('psalms', 146, '4', 'At death, a person’s thoughts perish.', CHECKED),
     ],
     teachingAim: 'Comfort the person by showing that the dead are not suffering.',
     conversationQuestion: 'Have you ever worried about whether loved ones who died are suffering?',
@@ -163,8 +163,8 @@ export const TOPICS: Topic[] = [
     summary:
       'Jesus gave his life as a ransom, so that people who put faith in him can have everlasting life.',
     references: [
-      scriptureEntry('matthew', 20, '28', 'Jesus came to give his life as a ransom.'),
-      scriptureEntry('john', 3, '16', 'God loved the world so much that he gave his Son.'),
+      scriptureEntry('matthew', 20, '28', 'Jesus came to give his life as a ransom.', CHECKED),
+      scriptureEntry('john', 3, '16', 'God loved the world so much that he gave his Son.', CHECKED),
     ],
     teachingAim: 'Help the person appreciate the love God and Jesus showed through the ransom.',
     conversationQuestion: 'What does it tell you about someone if they give their life for others?',
@@ -182,8 +182,8 @@ export const TOPICS: Topic[] = [
     summary:
       'The Bible says it is inspired by God. Its practical wisdom and its accuracy, even on scientific matters, help many people trust it.',
     references: [
-      scriptureEntry('2-timothy', 3, '16, 17', 'All Scripture is inspired of God and beneficial.'),
-      scriptureEntry('job', 26, '7', 'The earth hangs upon nothing.'),
+      scriptureEntry('2-timothy', 3, '16, 17', 'All Scripture is inspired of God and beneficial.', CHECKED),
+      scriptureEntry('job', 26, '7', 'The earth hangs upon nothing.', CHECKED),
     ],
     teachingAim: 'Give the person a reason to look into the Bible for themselves.',
     conversationQuestion: 'What would make you trust a book that gives advice for life?',
@@ -201,8 +201,8 @@ export const TOPICS: Topic[] = [
     summary:
       'The Bible gives practical advice that helps husbands, wives and children show love and respect and forgive one another.',
     references: [
-      scriptureEntry('ephesians', 5, '33', 'Husbands should love their wives; wives should respect their husbands.'),
-      scriptureEntry('colossians', 3, '13', 'Keep forgiving one another.'),
+      scriptureEntry('ephesians', 5, '33', 'Husbands should love their wives; wives should respect their husbands.', CHECKED),
+      scriptureEntry('colossians', 3, '13', 'Keep forgiving one another.', CHECKED),
     ],
     teachingAim: 'Show that the Bible has practical advice that really helps families.',
     conversationQuestion: 'What do you think is the most important thing for a happy family?',

@@ -21,6 +21,12 @@ describe('topic data', () => {
     expect(new Set(mains).size).toBe(mains.length)
   })
 
+  it('has every scripture reference checked, with a date and reviewer', () => {
+    for (const ref of TOPICS.flatMap((t) => t.references)) {
+      expect(ref.reviewStatus).toBe('verified')
+    }
+  })
+
   it('never marks anything verified without a check date and reviewer', () => {
     for (const ref of TOPICS.flatMap((t) => t.references)) {
       if (ref.reviewStatus === 'verified') {
@@ -67,7 +73,8 @@ describe('Scripture Connections', () => {
     await userEvent.click(screen.getByRole('link', { name: /The Resurrection/ }))
     expect(screen.getByRole('heading', { level: 1, name: 'The Resurrection' })).toBeInTheDocument()
     expect(screen.getByText('John 5:28, 29')).toBeInTheDocument()
-    expect(screen.getByText(/Pending review/)).toBeInTheDocument()
+    expect(screen.queryByText(/Pending review/)).not.toBeInTheDocument()
+    expect(screen.getByText(/Scriptures checked on JW.org on 2026-12-20/)).toBeInTheDocument()
     expect(screen.getAllByRole('link', { name: /Open on JW.org/ })[0]).toHaveAttribute(
       'target',
       '_blank',

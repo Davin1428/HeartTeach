@@ -31,21 +31,20 @@ export const SOURCE_REGISTRY: Record<string, SourceEntry> = {
     id: 'love-people-make-disciples',
     claimSummary: 'Official brochure about conversations and making disciples.',
     scriptureReference: '',
-    // URL supplied in blueprint Appendix B. Davin should open it once to confirm.
+    // URL from blueprint Appendix B; Davin confirmed it opens (2026-12-20).
     jwOrgUrl: 'https://www.jw.org/en/library/brochures/love-people-make-disciples/',
-    checkedOn: null,
-    checkedBy: null,
-    reviewStatus: 'pending',
+    checkedOn: '2026-12-20',
+    checkedBy: 'Davin',
+    reviewStatus: 'verified',
   },
   'psalm-37-29': {
     id: 'psalm-37-29',
-    claimSummary: 'Sample "Daily Thought" reference from the approved Home mockup.',
+    claimSummary: '"Daily Thought" reference from the approved Home mockup.',
     scriptureReference: 'Psalm 37:29',
-    // Left empty on purpose: the exact JW.org verse link has not been checked yet.
-    jwOrgUrl: '',
-    checkedOn: null,
-    checkedBy: null,
-    reviewStatus: 'pending',
+    jwOrgUrl: 'https://www.jw.org/en/library/bible/nwt/books/psalms/37/',
+    checkedOn: '2026-12-20',
+    checkedBy: 'Davin',
+    reviewStatus: 'verified',
   },
 }
 

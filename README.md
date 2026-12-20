@@ -14,7 +14,7 @@ privately planning your ministry. It is a personal project shared free with frie
 | --- | --- | --- |
 | 0. Setup | Repository, tooling, theme tokens, routes, README | Done |
 | 1. Visual shell | Home plus seven navigable placeholder screens | Done |
-| 2. Learning core | Scripture Connections, Scripture Recall, Put It Into Words | Done (references pending review) |
+| 2. Learning core | Scripture Connections, Scripture Recall, Put It Into Words | Done |
 | 3. Conversation Studio | Scripted practice scenarios and reflection | Not started |
 | 4. Personal area | Private, device-only ministry records and goals | Not started |
 | 5. Accounts (optional) | Secure login and synced private data | Not started |
@@ -139,19 +139,14 @@ onto a small phone. All seven destinations are on Home as launch cards.
   follow-up question, tick a self-review checklist, use an optional 60-second timer, and see a
   sample approach. Attempts can be saved, edited and deleted, and stay on this device only.
 
-All references are marked **Pending review** until checked. See
-[docs/REFERENCE_REVIEW.md](docs/REFERENCE_REVIEW.md) for the checklist.
+Davin checked all 20 scripture references and their JW.org links on 2026-12-20 (see
+[docs/REFERENCE_REVIEW.md](docs/REFERENCE_REVIEW.md)). New references start as **Pending
+review** until someone checks them.
 
 ## Items flagged for Davin
 
-**Phase 2 references:** check the 20 references and links in
-[docs/REFERENCE_REVIEW.md](docs/REFERENCE_REVIEW.md).
-
-1. **Daily Thought (Psalm 37:29)** is taken from the Home mockup and marked *Pending review*.
-   It has no link yet. Once you confirm the reference and its JW.org page, fill in `jwOrgUrl`,
-   `checkedOn`, `checkedBy` and set `reviewStatus: 'verified'` in `src/data/sourceRegistry.ts`.
-2. **Love People—Make Disciples link** comes from blueprint Appendix B. Open it once to confirm
-   it works, then mark it verified the same way.
+1. ~~Daily Thought (Psalm 37:29)~~ Checked on 2026-12-20.
+2. ~~Love People—Make Disciples link~~ Checked on 2026-12-20.
 3. **Home illustration** is cropped from the approved Home mockup, because no separate image
    was supplied. A clean copy of the illustration (without the logo or phone status bar) would
    look sharper. Replace `src/assets/home-hero.webp` with it.

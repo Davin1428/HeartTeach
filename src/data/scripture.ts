@@ -29,8 +29,8 @@ export type BookId = keyof typeof BOOKS
 /**
  * Link to a Bible chapter in the online Bible on JW.org.
  *
- * PENDING REVIEW: this address pattern could not be opened from the build
- * environment. If Davin finds it is wrong, fix it here and every link updates.
+ * Davin confirmed on 2026-12-20 that these links open the right chapters.
+ * If JW.org ever changes its addresses, fix the pattern here and every link updates.
  */
 export function jwOrgChapterUrl(book: BookId, chapter: number): string {
   return `https://www.jw.org/en/library/bible/nwt/books/${BOOKS[book].slug}/${chapter}/`
@@ -39,13 +39,23 @@ export function jwOrgChapterUrl(book: BookId, chapter: number): string {
 /**
  * Builds a registry entry for a scripture reference, for example
  * scriptureEntry('psalms', 37, '29', 'The righteous will live on the earth')
- * gives "Psalm 37:29". New entries always start as "pending".
+ * gives "Psalm 37:29". Entries are "pending" unless a review (who checked it
+ * and when) is passed in.
  */
+export interface Review {
+  checkedOn: string
+  checkedBy: string
+}
+
+/** Davin checked every Phase 2 reference and link on JW.org on this date. */
+export const CHECKED_BY_DAVIN_2026_12_20: Review = { checkedOn: '2026-12-20', checkedBy: 'Davin' }
+
 export function scriptureEntry(
   book: BookId,
   chapter: number,
   verses: string,
   claimSummary: string,
+  review?: Review,
 ): SourceEntry {
   const reference = `${BOOKS[book].name} ${chapter}:${verses}`
   return {
@@ -53,8 +63,8 @@ export function scriptureEntry(
     claimSummary,
     scriptureReference: reference,
     jwOrgUrl: jwOrgChapterUrl(book, chapter),
-    checkedOn: null,
-    checkedBy: null,
-    reviewStatus: 'pending',
+    checkedOn: review?.checkedOn ?? null,
+    checkedBy: review?.checkedBy ?? null,
+    reviewStatus: review ? 'verified' : 'pending',
   }
 }
